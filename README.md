@@ -9,10 +9,10 @@ If you are new to Linux like me (thanks TPM 2.0!) you will find the adoption of 
 
 ## Setup:
 
-git clone https://github.com/LoganBernthall/aproposUI.git
-cd aproposUI
-chmod +x setup.sh
-./setup.sh
+* git clone https://github.com/LoganBernthall/aproposUI.git
+* cd aproposUI
+* chmod +x setup.sh
+* ./setup.sh
 
 ## Demo
 
