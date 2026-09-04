@@ -4,6 +4,9 @@ gi.require_version("Gtk", "3.0")
 import subprocess
 from gi.repository import Gtk
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+GLADE_FILE = os.path.join(BASE_DIR, "main.glade")
+SCRIPT_PATH = os.path.abspath(os.path.join(BASE_DIR, "..", "Scripts", "Searcher.sh"))
 
 class Handler:
     def __init__(self, builder):
