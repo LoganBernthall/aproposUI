@@ -14,14 +14,4 @@ If you are new to Linux like me (thanks TPM 2.0!) you will find the adoption of 
 * chmod +x setup.sh
 * ./setup.sh
 
-## Demo
 
-"Uhhh what is that command?"
-
-"What the F IS THAT COMMAND!"
-
-"okay let me search it up."
-
-"AH! I have it"
-
-"Now let me also run sudo rm -rf /* j and git good"
